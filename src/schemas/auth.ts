@@ -15,4 +15,12 @@ export const registerSchema = z
     path: ["confirmPassword"],
   });
 
+export const verifySchema = z.object({
+  code: z
+    .string()
+    .length(6, "Code must be 6 digits.")
+    .regex(/^\d+$/, "Code must contain only digits."),
+});
+
 export type RegisterInput = z.infer<typeof registerSchema>;
+export type VerifyInput = z.infer<typeof verifySchema>;
