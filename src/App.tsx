@@ -4,6 +4,7 @@ import HomePage from "./pages/HomePage";
 import RegisterPage from "./pages/RegisterPage";
 import VerifyPage from "./pages/VerifyPage";
 import LoginPage from "./pages/LoginPage";
+import EstimateFormPage from "./pages/EstimateFormPage";
 
 export default function App() {
   return (
@@ -15,6 +16,7 @@ export default function App() {
           <Route path="/register" element={<RegisterPage />} />
           <Route path="/verify" element={<VerifyPage />} />
           <Route path="/login" element={<LoginPage />} />
+          <Route path="/estimate" element={<EstimateFormPage />} />
         </Routes>
       </main>
     </div>
