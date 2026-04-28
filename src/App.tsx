@@ -7,6 +7,7 @@ import LoginPage from "./pages/LoginPage";
 import EstimateFormPage from "./pages/EstimateFormPage";
 import EstimateResultPage from "./pages/EstimateResultPage";
 import DashboardPage from "./pages/DashboardPage";
+import MethodologyPage from "./pages/MethodologyPage";
 
 export default function App() {
   return (
@@ -21,6 +22,7 @@ export default function App() {
           <Route path="/estimate" element={<EstimateFormPage />} />
           <Route path="/estimate/result" element={<EstimateResultPage />} />
           <Route path="/analytics" element={<DashboardPage />} />
+          <Route path="/methodology" element={<MethodologyPage />} />
         </Routes>
       </main>
     </div>
